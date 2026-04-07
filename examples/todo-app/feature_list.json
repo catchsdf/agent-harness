@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "projectName": "todo-app",
+  "features": [
+    {
+      "id": "feat-001",
+      "category": "functional",
+      "description": "New chat button creates a fresh conversation",
+      "steps": [
+        "Navigate to main interface",
+        "Click the 'New Chat' button",
+        "Verify a new empty conversation is created",
+        "Verify conversation appears in sidebar"
+      ],
+      "passes": false,
+      "priority": 1,
+      "createdAt": "2026-04-07T10:00:00Z",
+      "updatedAt": "2026-04-07T10:00:00Z"
+    },
+    {
+      "id": "feat-002",
+      "category": "functional",
+      "description": "Send message and receive AI response",
+      "steps": [
+        "Type message in input field",
+        "Click send button",
+        "Verify message appears in chat",
+        "Wait for AI response",
+        "Verify AI response appears"
+      ],
+      "passes": false,
+      "priority": 2,
+      "createdAt": "2026-04-07T10:00:00Z",
+      "updatedAt": "2026-04-07T10:00:00Z"
+    },
+    {
+      "id": "feat-003",
+      "category": "functional",
+      "description": "Conversation history persists after refresh",
+      "steps": [
+        "Send a message",
+        "Verify AI response received",
+        "Refresh the page",
+        "Verify conversation is still visible",
+        "Verify message history is intact"
+      ],
+      "passes": false,
+      "priority": 3,
+      "createdAt": "2026-04-07T10:00:00Z",
+      "updatedAt": "2026-04-07T10:00:00Z"
+    }
+  ],
+  "createdAt": "2026-04-07T10:00:00Z",
+  "updatedAt": "2026-04-07T10:00:00Z"
+}

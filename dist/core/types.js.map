@@ -1,0 +1,1 @@
+{"version":3,"file":"types.js","sourceRoot":"","sources":["../../src/core/types.ts"],"names":[],"mappings":";AAAA,+EAA+E;AAC/E,yCAAyC;AACzC,qEAAqE;AACrE,+EAA+E;;;AAsGlE,QAAA,cAAc,GAA2B;IACpD,eAAe,EAAE,mBAAmB;IACpC,eAAe,EAAE,qBAAqB;IACtC,cAAc,EAAE,SAAS;IACzB,UAAU,EAAE,IAAI;IAChB,YAAY,EAAE,QAAQ;IACtB,UAAU,EAAE,CAAC;IACb,cAAc,EAAE,MAAM;CACvB,CAAC"}

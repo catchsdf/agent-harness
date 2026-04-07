@@ -1,0 +1,23 @@
+{
+  "name": "agent-harness",
+  "version": "1.0.0",
+  "description": "Long-Running Agent Harness Framework based on Anthropic's patterns",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "jest",
+    "example": "ts-node examples/cli-agent/example.ts"
+  },
+  "keywords": ["agent", "harness", "claude", "llm", "autonomous"],
+  "license": "MIT",
+  "dependencies": {
+    "simple-git": "^3.22.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
